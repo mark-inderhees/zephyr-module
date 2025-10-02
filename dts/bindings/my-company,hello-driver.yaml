@@ -1,0 +1,12 @@
+description: My Company Hello Driver
+compatible: "my-company,hello-driver"
+
+properties:
+  label:
+    type: string
+    description: "Human readable string describing the device."
+    required: false
+  message:
+    type: string
+    description: "The message to print."
+    required: true

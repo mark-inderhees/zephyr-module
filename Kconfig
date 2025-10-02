@@ -1,0 +1,10 @@
+menu "My Zephyr Module"
+
+config MY_ZEPHYR_MODULE
+	bool "My Zephyr Module"
+	help
+	  This is the top-level Kconfig option for the module.
+
+rsource "drivers/hello_driver/Kconfig"
+
+endmenu

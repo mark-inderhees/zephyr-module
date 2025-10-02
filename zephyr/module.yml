@@ -1,3 +1,6 @@
 name: my_zephyr_module
 build:
   cmake: .
+  kconfig: Kconfig
+  settings:
+    dts_root: .
