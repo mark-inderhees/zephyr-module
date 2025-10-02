@@ -1,9 +1,10 @@
 cmake_minimum_required(VERSION 3.20.0)
 
-zephyr_library()
+# Add library include directories to syscall parsing
+list(APPEND SYSCALL_INCLUDE_DIRS ${CMAKE_CURRENT_SOURCE_DIR}/include)
+set(SYSCALL_INCLUDE_DIRS ${SYSCALL_INCLUDE_DIRS} PARENT_SCOPE)
 
+zephyr_library()
 zephyr_include_directories(include)
 zephyr_library_sources(src/hello_world_module.c)
-
-# Add the new driver subdirectory
-add_subdirectory(drivers/hello_driver)
+zephyr_library_sources(src/hello_driver.c)
