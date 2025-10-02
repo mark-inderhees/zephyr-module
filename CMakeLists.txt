@@ -6,5 +6,4 @@ set(SYSCALL_INCLUDE_DIRS ${SYSCALL_INCLUDE_DIRS} PARENT_SCOPE)
 
 zephyr_library()
 zephyr_include_directories(include)
-zephyr_library_sources(src/hello_world_module.c)
 zephyr_library_sources(src/hello_driver.c)
